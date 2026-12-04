@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:restaurante_dora/core/constans/app_colors.dart';
-import 'login_screen.dart';
+import 'login_screen/login_screen.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -13,7 +13,7 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   void initState() {
     super.initState();
-    Future.delayed(const Duration(seconds: 25), () {
+    Future.delayed(const Duration(seconds: 2), () {
       if (mounted) {
         Navigator.pushReplacement(
           context,
@@ -43,7 +43,7 @@ class _SplashScreenState extends State<SplashScreen> {
             ),
             const SizedBox(height: 24),
             const Text(
-              'Mi Restaurante',
+              'Restaurante Dora',
               style: TextStyle(
                 color: Colors.white,
                 fontSize: 28,

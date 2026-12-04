@@ -36,15 +36,15 @@ class AppTheme{
       fillColor: AppColors.surface,
       contentPadding: const EdgeInsets.symmetric(horizontal: 16,vertical: 14),
       border: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(30),
         borderSide: BorderSide.none,
       ),
       enabledBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
-        borderSide: BorderSide(color: AppColors.textLight),
+        borderRadius: BorderRadius.circular(30),
+        borderSide: BorderSide(color:AppColors.textLight),
       ),
       focusedBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(30),
         borderSide: BorderSide(color: AppColors.primary,width: 2),
       ),
     )
